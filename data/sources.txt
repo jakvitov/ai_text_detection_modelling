@@ -1,0 +1,2 @@
+Function words source: https://github.com/meta-toolkit/meta/blob/master/data/function-words.txt
+AI favourite words source: https://arxiv.org/html/2406.07016v5, https://preview.aclanthology.org/setup/2025.coling-main.426

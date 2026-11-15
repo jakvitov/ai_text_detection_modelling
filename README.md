@@ -1,1 +1,1 @@
-# ai_text_detection_modelling
+Download https://www.kaggle.com/datasets/danielwillgeorge/glove6b100dtxt/data Glove6B and place txt file in the ./data directory.
