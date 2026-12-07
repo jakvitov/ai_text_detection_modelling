@@ -1,0 +1,23 @@
+What Money Actually Is (Hint: Mostly Faith)
+
+When I was about ten, my dad showed me a banknote and asked me what it was worth. "Twenty," I said. "No," he said. "It's worth a piece of paper. Everybody just agrees it's twenty." I thought he was being annoying. Turns out he was being profound.
+
+Money is a shared belief. That's pretty much the whole thing. A banknote is paper, the figure in your bank account is an entry in some database, and both work because we all go along with it. Once you see it that way, the whole history of cash, from shells and salt to gold coins to contactless payments, starts to make more sense.
+
+The original problem was barter. If you make shoes and you want bread, but the baker doesn't need shoes, you're stuck. A medium everybody accepts fixes that: sell your shoes for something, spend it on bread later. To work, the stuff has to last, be easy to carry, be divisible, and be scarce. Gold and silver ticked those boxes, which is why they circulated for thousands of years.
+
+Paper started as receipts. Goldsmiths gave out notes promising metal on demand, and people noticed it was easier to carry the note than the gold. Governments eventually took over printing, and later most of them cut the link to gold altogether. So today's money is "fiat": it works because the government says it's legal tender and we trust them not to wreck it.
+
+Which they sometimes do. Germany in the 1920s, Zimbabwe, Venezuela: governments printed too much, prices went bananas, savings evaporated. People went back to bartering or using foreign cash. The lesson I take from it is that money's stability depends on how much people believe in whoever stands behind it, not on what it's physically made of.
+
+People invent their own money all the time, honestly: time banks, local vouchers, loyalty points. Prisoners of war used cigarettes. Gamers trade virtual coins that only mean something inside a game. Almost anything works as long as a group agrees to accept it. So the question is never what money is made of, only who's willing to vouch for it.
+
+Then in 2009 came Bitcoin, which was a rather cheeky experiment: money without a central authority. A shared ledger, the blockchain, records every transaction, and thousands of independent computers check it. The supply is capped, so, in theory, nobody can water it down by decree. Fans see protection against inflation and state overreach. Critics point at the wild price swings, the electricity use in some designs, and how often it shows up in scams. I've gone back and forth on it. I own a tiny bit, and I check the price far too often.
+
+Meanwhile governments are wading in. Some ban it, some regulate and tax it, and central banks are working on their own digital currencies, which would be quick and cheap but could, in principle, let the state see every payment you make. That one makes me twitchy.
+
+Even without crypto, cash is fading. I can't remember the last time I carried more than a ten-note. Mobile payments have been wonderful in places without bank branches, like East Africa, where a farmer can get paid through a basic phone. But a fully cashless world leaves out people without phones or accounts, and those are usually the people who can least afford to be left out.
+
+A short, slightly embarrassing story. I once tried to pay for a coffee in a small village with a note the shopkeeper had never seen, and he took it, squinted, checked it under a lamp and then, after a long pause, accepted it with a shrug. In that moment my money was worth exactly what one man's trust in it was worth. Three seconds later it was worth a coffee. That's the entire system, honestly, shrunk to a counter and a lamp. My dad still pays in cash and finds it suspicious that I don't. "How do you know your money exists?" he asks. Honestly, I'm not entirely sure.
+
+So the tension never goes away: convenience against privacy, efficiency against resilience. Every kind of money has had it. Banks, governments, mathematical protocols, communities, they're all answers to the same question, which is who do you trust? Trust, not metal or code, is the foundation of every currency ever used. And my dad, of course, was right.

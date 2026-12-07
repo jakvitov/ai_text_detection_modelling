@@ -1,0 +1,19 @@
+The Day Everyone Agreed What Time It Was
+
+Here's something that blew my mind when I first heard it: for most of history, there was no such thing as "the time." Every town just kept its own, set by the sun. Noon was whenever the sun hit its highest point, and if you walked fifty kilometers east, your noon came a bit earlier. Nobody cared much. You were on foot, or on a horse. Who's checking?
+
+Then came the railways, and suddenly everyone cared. Trains moved fast enough that the gaps between towns became a real headache. A timetable has to say when a train leaves, but whose "when"? In the United States, companies ran on dozens of different local times, and big stations sometimes had a wall of clocks, one for each line. People missed connections constantly. Worse, two trains on one track needed to agree exactly on the hour, or you got a crash. It wasn't just annoying; it was dangerous.
+
+Britain sorted it out first. Railway companies adopted Greenwich Mean Time in the 1840s, and the post offices and towns slowly followed. In North America, the railways introduced standard time zones on November 18, 1883, a day people sometimes call the Day of Two Noons, because in plenty of cities the clocks had to be reset and a stretch of time was repeated or skipped.
+
+Next came the international bit. A conference in Washington, in 1884, with delegates from twenty-five countries, picked the meridian running through Greenwich as zero. The world got sliced into twenty-four zones, each about fifteen degrees wide. Not everyone was thrilled. France held out for years and defined its time in relation to Paris, which I find rather endearing.
+
+Honestly, time zones are still more about politics than geography. China covers five natural zones and uses one, so in the far west the sun may not rise till mid-morning. India sits half an hour off its neighbors. Nepal went for forty-five minutes, just to be different, I suppose. Samoa skipped an entire day in 2011 to hop to the other side of the date line and be closer to its trading partners. Imagine losing a Friday.
+
+The telegraph did something similar for navigators and astronomers, letting people compare time across huge distances. Ships carried chronometers set to Greenwich so they could work out longitude at sea. Now it's all atomic clocks, counting the vibrations of cesium atoms, with the odd leap second added because the Earth wobbles a bit in its spin. Perfect precision, it turns out, keeps slipping away.
+
+And then there's daylight saving time, which I have never met anyone who loves. Introduced during the First World War to save fuel, it moves the clocks forward in spring and back in autumn. Defenders point to long summer evenings. Critics talk about wrecked sleep and savings that never quite materialize. Plenty of countries now argue about scrapping it, and the arguments are weirdly heated.
+
+I once missed a train in a tiny border town because of a time zone I didn't know existed. The train was fine; I'd simply read the timetable in my phone's idea of the hour, not the station's. It left while I was drinking a coffee. The station clock, a big old thing with Roman numerals, was exactly an hour off my wrist and I stood there feeling stupid in two time zones at once. The stationmaster, a calm man in a gray cap, just shrugged and said the next one was at six. Honestly the whole thing made me understand railway people in 1883 a lot better. They were trying to avoid exactly this kind of stupidity, except with higher stakes and a lot more soot. Now I check the time zone before I go anywhere. Lesson learned.
+
+What I like about all this is how invisible it is. The hour on your phone feels like a fact of nature, but it's an agreement, negotiated by engineers and diplomats a century and a half ago. We all just keep honoring it.

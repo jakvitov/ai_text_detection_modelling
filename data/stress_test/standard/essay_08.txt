@@ -1,0 +1,19 @@
+The Printing Press and the Spread of Ideas
+
+Around 1440, a goldsmith in the German city of Mainz named Johannes Gutenberg developed a system of movable metal type that could reproduce text quickly and accurately. The invention is often counted among the most important in history, and the reasons become clear when we consider how information traveled before and after it appeared.
+
+Before the press, books were copied by hand, usually by monks working in scriptoria. A single volume might take months to complete, and the cost placed books beyond the reach of nearly everyone except the church, the nobility, and wealthy institutions. Copying also introduced errors, since each scribe might miscopy a word or alter a passage, so two copies of the same book could differ in subtle ways.
+
+Gutenberg's innovation combined several existing technologies: oil-based ink, a screw press adapted from winemaking, and, most importantly, individual metal letters that could be arranged, printed, and reused. Once a page was set, hundreds of identical copies could be produced in a day. Within fifty years, printing shops had opened in hundreds of European towns, and millions of books were in circulation.
+
+The consequences were enormous. Falling prices put books within reach of merchants, lawyers, and eventually ordinary families. Literacy rose, since there was now a reason to learn to read. Scholars could compare identical editions, share discoveries across borders, and build on each other's work without waiting for a manuscript to travel.
+
+Religion was transformed. When Martin Luther posted his criticisms of church practices in 1517, printers spread his pamphlets across Germany within weeks. The Reformation might have remained a local dispute without the press. Instead it became a continental movement, and the translation of the Bible into vernacular languages allowed ordinary believers to read scripture for themselves.
+
+Science benefited as well. Astronomers, anatomists, and mathematicians could publish detailed diagrams that were reproduced exactly, a necessity for fields that rely on precise illustration. The scientific revolution of the sixteenth and seventeenth centuries relied on this reliable circulation of data and argument, and the idea of knowledge as a cumulative, shared enterprise took root.
+
+Authorities, naturally, were alarmed. Governments and churches introduced licensing, censorship, and lists of banned books, attempting to control what could be printed. These efforts met with limited success, because ideas proved easier to reproduce than to suppress. Printers in neighboring jurisdictions simply smuggled forbidden works across borders.
+
+The economics of publishing changed too. Printers became entrepreneurs, gambling on which titles would sell, and a new profession of authors, editors, and booksellers emerged. Cities such as Venice, Paris, and Antwerp became centers of the trade, and standardized spelling and grammar gradually took shape as printers tried to appeal to readers across regions. Printing quietly helped to create national languages as well as national audiences. The same pattern recurs whenever a new medium appears, as pamphlets, newspapers, radio, and television each rewrote the rules of debate in their turn. Each time, alarm gave way to adaptation.
+
+The parallels with the digital age are hard to ignore. Each new medium that lowers the cost of sharing information brings both opportunity and disruption. The press taught Europe that the democratization of knowledge is rarely smooth, but also that, in the long run, its benefits are difficult to reverse.
